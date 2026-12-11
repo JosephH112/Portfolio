@@ -169,7 +169,7 @@
       <h1 class="title experience-title">Experience</h1>
       <div class="career-grid">
         <div class="details-container career-card"><p class="eyebrow">Jan – Present</p><h3>Emetric</h3><p>Software Quality Assurance Analyst</p></div>
-        <div class="details-container career-card"><p class="eyebrow">Fall 2026 – Present</p><h3>SAMSAT</h3><p>Embedded Software Development R&amp;D Intern</p><a class="inline-link" href="#samsat">Explore STEM Phones project</a></div>
+        <div class="details-container career-card"><p class="eyebrow">Fall 2026 – Present</p><h3>SAMSAT</h3><p>Embedded Software Development R&amp;D Intern</p><p class="career-note">Kiosk software modernization, feature development and museum deployment.</p><a class="inline-link" href="#samsat">Explore STEM Phones project</a></div>
         <div class="details-container career-card"><p class="eyebrow">Summer 2026</p><h3>CPS Energy</h3><p>Reliability &amp; Protocols Compliance Intern</p><p class="career-note">Power systems, compliance automation and grid operations.</p></div>
       </div>
 
@@ -289,18 +289,18 @@
             <a class="project-photo phone-photo" href="./images/samsat-stem-phone.jpg" target="_blank" rel="noopener" aria-label="View full SAMSAT kiosk photo"><img src="./images/samsat-stem-phone.jpg" alt="Updated STEM Phones exhibit interface" loading="lazy" /></a>
             <p class="eyebrow">Museum exhibit · Fall 2026 – Present</p>
             <h2 class="experience-sub-title project-title">SAMSAT STEM Phones</h2>
-            <p class="project-description">Co-developing a Windows-based interactive museum exhibit in a two-person software team. Modernized the inherited application by separating its interface into reusable components and improving the experience for visitors.</p>
-            <p class="project-metric"><strong>3,120 → 290</strong> lines in the primary QML file after modularization</p>
-            <div class="tech-tags"><span>C++</span><span>Qt 6</span><span>QML</span><span>CMake</span></div>
-            <details class="project-details"><summary>Engineering details</summary><p>Compared inherited application versions, refactored the V3 interface, and prototyped educational messaging with branching conversations, scripted responses and session resets. Coordinated hardware testing and release planning with teammates.</p></details>
+            <p class="project-description">Modernizing public-facing STEM touchscreen kiosks at AREA 21 as part of a two-person software team. Resolved inherited bugs, improved existing apps, reorganized the home screen to meet museum leadership requirements and deployed updated software on-site.</p>
+            <p class="project-metric"><strong>3,120 → ~290</strong> lines in the main QML file through team modularization</p>
+            <div class="tech-tags"><span>C++</span><span>Qt 6</span><span>QML</span><span>JavaScript</span><span>CMake</span><span>GitHub</span></div>
+            <details class="project-details"><summary>Engineering details</summary><p><strong>Software modernization:</strong> Compared inherited versions, helped modularize the interface, hid six unfinished apps and improved navigation and usability.</p><p><strong>Feature development:</strong> Designed and tested an offline educational Messages prototype with 52 scripted responses, branching conversations and inactivity resets; prepared Qt/QML integration components.</p><p><strong>Deployment &amp; distribution:</strong> Collaborated on physical kiosk testing and museum deployment. Established a GitHub release workflow and published a portable Windows demo pre-release.</p></details>
           </article>
           <article class="details-container color-container featured-project" id="ball-beam">
             <a class="project-photo" href="./images/fpga-ball-beam.jpg" target="_blank" rel="noopener" aria-label="View full ball and beam photo"><img src="./images/fpga-ball-beam.jpg" alt="Artix-7 FPGA, ultrasonic sensor, servo, acrylic beam and green ball" loading="lazy" /></a>
             <p class="eyebrow">Digital Systems Design · Fall 2026</p>
             <h2 class="experience-sub-title project-title">FPGA Ball &amp; Beam Balancing System</h2>
-            <p class="project-description">Co-developed a closed-loop control system that measures the position of a ball with an ultrasonic sensor and adjusts a servo-driven beam to correct its position.</p>
+            <p class="project-description">Co-developed a real-time Verilog feedback controller on an Artix-7 FPGA with a teammate. Integrated ultrasonic position sensing and PWM servo control to automatically balance a ball on a physical beam.</p>
             <div class="tech-tags"><span>Verilog HDL</span><span>Vivado</span><span>Artix-7</span><span>PWM</span></div>
-            <details class="project-details"><summary>Engineering details</summary><p>Implemented and tuned a five-zone feedback controller with calibrated servo commands, manual and automatic modes, XDC pin constraints and an eight-digit diagnostic display. Validated position correction on physical hardware; large disturbances remained a limitation.</p></details>
+            <details class="project-details"><summary>Engineering details</summary><p>Built on supplied hardware and starter modules to implement and tune a five-zone position-based controller. Integrated manual and automatic modes, XDC pin constraints and live eight-digit hexadecimal diagnostics for sensor readings and servo commands. Validated automatic correction of smaller disturbances on physical hardware; extreme disturbances exceeded the controller’s recovery capability.</p></details>
             <details class="project-details demo-details"><summary>Watch hardware demo</summary><video controls muted playsinline preload="none" poster="./images/fpga-ball-beam.jpg" aria-label="Silent ball and beam demonstration"><source src="./images/fpga-demo.mp4" type="video/mp4" />Your browser does not support video.</video></details>
           </article>
         </div>
