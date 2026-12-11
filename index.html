@@ -8,6 +8,16 @@
     <meta name="description" content="Joseph Hanna — computer engineering student at UTSA. Embedded systems, software engineering, FPGA projects and professional experience." />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="media.css" />
+    <style>
+      .clearance-hero { display: inline-flex; flex-direction: column; align-items: center; max-width: 100%; margin: 0 auto 1.4rem; gap: .3rem; }
+      .clearance-badge { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .55rem 1rem; background: #353535; color: #fff; border: 1px solid #353535; border-radius: 2rem; font-size: .92rem; font-weight: 600; text-align: center; line-height: 1.4; }
+      .clearance-badge svg, .clearance-heading svg { flex: 0 0 auto; }
+      #profile .clearance-hero .clearance-status { font-size: .76rem; font-weight: 400; color: #555; line-height: 1.5; }
+      .clearance-feature { border: 1px solid #777; border-radius: 1rem; background: #f5f5f5; padding: 1rem .85rem; margin: 0 0 1.5rem; text-align: left; }
+      .clearance-heading { display: flex; align-items: center; gap: .6rem; color: #222; }
+      .clearance-heading h3 { font-size: 1.05rem; line-height: 1.4; }
+      .clearance-feature .credential-note { margin-left: 0; }
+    </style>
   </head>
 
   <body>
@@ -54,6 +64,10 @@
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Joseph Hanna</h1>
         <p class="section__text__p2">Computer Engineering Student (UTSA)</p>
+        <div class="clearance-hero">
+          <span class="clearance-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg> DOE L Security Clearance</span>
+          <p class="clearance-status">Granted Sept. 2026 · Eligible for reinstatement</p>
+        </div>
 
         <div class="btn-container">
           <a class="btn btn-color-2" href="./Joseph_Hanna_Resume_2026.pdf" download>Download Resume</a>
@@ -214,6 +228,10 @@
 
           <div class="details-container">
             <h2 class="experience-sub-title">Certifications &amp; Clearance</h2>
+            <div class="clearance-feature">
+              <div class="clearance-heading"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg><h3>DOE L Security Clearance</h3></div>
+              <p class="credential-note">Granted Sept. 2026 · Eligible for reinstatement</p>
+            </div>
             <div class="article-container">
 
               <article>
@@ -234,14 +252,7 @@
                 <div><h3>CompTIA ITF+</h3></div>
               </article>
 
-              <article>
-                <img
-                  src="./images/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div><h3>DOE L Security Clearance</h3><p class="credential-note">Granted Sept. 2026; eligible for reinstatement</p></div>
-              </article>
+
 
             </div>
           </div>
