@@ -5,6 +5,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Joseph Hanna | Portfolio</title>
+    <meta name="description" content="Joseph Hanna — computer engineering student at UTSA. Embedded systems, software engineering, FPGA projects and professional experience." />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="media.css" />
   </head>
@@ -25,20 +26,21 @@
     <nav id="hamburger-nav">
       <div class="logo">Joseph Hanna</div>
       <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
+        <button class="hamburger-icon" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
           <span></span>
           <span></span>
           <span></span>
-        </div>
-        <div class="menu-links">
+        </button>
+        <ul class="menu-links" id="mobile-menu">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-        </div>
+        </ul>
       </div>
     </nav>
 
+    <main>
     <section id="profile">
       <div class="section__pic-container">
         <img
@@ -54,6 +56,7 @@
         <p class="section__text__p2">Computer Engineering Student (UTSA)</p>
 
         <div class="btn-container">
+          <a class="btn btn-color-2" href="./Joseph_Hanna_Resume_2026.pdf" download>Download Resume</a>
           <button
             class="btn btn-color-1"
             onclick="location.href='./#contact'"
@@ -63,12 +66,8 @@
         </div>
 
         <div id="socials-container">
-          <img
-            src="./images/linkedin.png"
-            alt="My LinkedIn profile"
-            class="icon"
-            onclick="location.href='https://www.linkedin.com/in/joseph-hanna06/'"
-          />
+          <a href="https://www.linkedin.com/in/joseph-hanna06/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><img src="./images/linkedin.png" alt="LinkedIn" class="icon" /></a>
+          <a href="./Joseph_Hanna_Resume_2026.pdf" target="_blank" rel="noopener" class="resume-view">View Resume</a>
         </div>
       </div>
     </section>
@@ -109,7 +108,7 @@
               />
               <h3>Technical Focus</h3>
               <p>
-                Embedded Systems | Software | Power Systems <br />
+                Embedded Systems | Software Engineering | Power Systems
               </p>
             </div>
           </div>
@@ -119,7 +118,7 @@
               I started college at UTSA interested in engineering, but the more
               hands-on work I did, the more I realized I enjoyed building
               systems that connect hardware and software. Through projects,
-              independent learning, and my internship at CPS Energy, I’ve
+              independent learning, and my internships at CPS Energy and SAMSAT, I’ve
               worked with microcontrollers, C/C++, Python, digital logic,
               debugging, and power-system technologies. Those experiences have
               helped me understand how the same engineering fundamentals can
@@ -141,8 +140,13 @@
     </section>
 
     <section id="experience">
-      <p class="section__text__p1 explore-subtext"></p>
+      <p class="section__text__p1">Explore My Background</p>
       <h1 class="title experience-title">Experience</h1>
+      <div class="career-grid">
+        <div class="details-container career-card"><p class="eyebrow">Jan – Present</p><h3>Emetric</h3><p>Software Quality Assurance Analyst</p></div>
+        <div class="details-container career-card"><p class="eyebrow">Fall 2026 – Present</p><h3>SAMSAT</h3><p>Embedded Software Development R&amp;D Intern</p><a class="inline-link" href="#samsat">Explore STEM Phones project</a></div>
+        <div class="details-container career-card"><p class="eyebrow">Summer 2026</p><h3>CPS Energy</h3><p>Reliability &amp; Protocols Compliance Intern</p><p class="career-note">Power systems, compliance automation and grid operations.</p></div>
+      </div>
 
       <div class="experience-details-container">
         <div class="about-containers">
@@ -184,7 +188,7 @@
                   alt="Experience icon"
                   class="icon"
                 />
-                <div><h3>Digital Logic</h3></div>
+                <div><h3>Verilog &amp; FPGA</h3></div>
               </article>
 
               <article>
@@ -193,7 +197,7 @@
                   alt="Experience icon"
                   class="icon"
                 />
-                <div><h3>Linux</h3></div>
+                <div><h3>Qt / QML</h3></div>
               </article>
 
               <article>
@@ -236,7 +240,7 @@
                   alt="Experience icon"
                   class="icon"
                 />
-                <div><h3>Security+ (In Progress)</h3></div>
+                <div><h3>DOE L Security Clearance</h3><p class="credential-note">Granted Sept. 2026; eligible for reinstatement</p></div>
               </article>
 
               <article>
@@ -263,7 +267,7 @@
                   alt="Experience icon"
                   class="icon"
                 />
-                <div><h3>Network Theory</h3></div>
+                <div><h3>Digital Systems Design</h3></div>
               </article>
 
             </div>
@@ -285,24 +289,45 @@
       <h1 class="title">Projects</h1>
 
       <div class="experience-details-container">
-        <div class="about-containers">
+        <div class="about-containers featured-projects">
+          <article class="details-container color-container featured-project" id="samsat">
+            <a class="project-photo phone-photo" href="./images/samsat-stem-phone.jpg" target="_blank" rel="noopener" aria-label="View full SAMSAT kiosk photo"><img src="./images/samsat-stem-phone.jpg" alt="Updated STEM Phones exhibit interface" loading="lazy" /></a>
+            <p class="eyebrow">Museum exhibit · Fall 2026 – Present</p>
+            <h2 class="experience-sub-title project-title">SAMSAT STEM Phones</h2>
+            <p class="project-description">Co-developing a Windows-based interactive museum exhibit in a two-person software team. Modernized the inherited application by separating its interface into reusable components and improving the experience for visitors.</p>
+            <p class="project-metric"><strong>3,120 → 290</strong> lines in the primary QML file after modularization</p>
+            <div class="tech-tags"><span>C++</span><span>Qt 6</span><span>QML</span><span>CMake</span></div>
+            <details class="project-details"><summary>Engineering details</summary><p>Compared inherited application versions, refactored the V3 interface, and prototyped educational messaging with branching conversations, scripted responses and session resets. Coordinated hardware testing and release planning with teammates.</p></details>
+          </article>
+          <article class="details-container color-container featured-project" id="ball-beam">
+            <a class="project-photo" href="./images/fpga-ball-beam.jpg" target="_blank" rel="noopener" aria-label="View full ball and beam photo"><img src="./images/fpga-ball-beam.jpg" alt="Artix-7 FPGA, ultrasonic sensor, servo, acrylic beam and green ball" loading="lazy" /></a>
+            <p class="eyebrow">Digital Systems Design · Fall 2026</p>
+            <h2 class="experience-sub-title project-title">FPGA Ball &amp; Beam Balancing System</h2>
+            <p class="project-description">Co-developed a closed-loop control system that measures the position of a ball with an ultrasonic sensor and adjusts a servo-driven beam to correct its position.</p>
+            <div class="tech-tags"><span>Verilog HDL</span><span>Vivado</span><span>Artix-7</span><span>PWM</span></div>
+            <details class="project-details"><summary>Engineering details</summary><p>Implemented and tuned a five-zone feedback controller with calibrated servo commands, manual and automatic modes, XDC pin constraints and an eight-digit diagnostic display. Validated position correction on physical hardware; large disturbances remained a limitation.</p></details>
+            <details class="project-details demo-details"><summary>Watch hardware demo</summary><video controls muted playsinline preload="none" poster="./images/fpga-ball-beam.jpg" aria-label="Silent ball and beam demonstration"><source src="./images/fpga-demo.mp4" type="video/mp4" />Your browser does not support video.</video><p class="credential-note">Audio removed.</p></details>
+          </article>
+        </div>
+        <h2 class="more-projects">More Projects</h2>
+        <div class="about-containers older-projects">
 
           <div class="details-container color-container">
             <div class="article-container">
               <img
                 src="./images/Ai-Photo.png"
                 alt="AI Image Generator result"
-                class="project-img"
+                class="project-img" loading="lazy"
               />
               <img
                 src="./images/Ai-Layout.png"
                 alt="AI Image Generator interface"
-                class="project-img"
+                class="project-img" loading="lazy"
               />
             </div>
 
             <h2 class="experience-sub-title project-title">
-              AI Image Generator
+              Local AI Image Generator
             </h2>
 
             <p class="project-description">
@@ -319,7 +344,7 @@
               <img
                 src="./images/Logic_Design_Project.png"
                 alt="Hex Display Logic Design"
-                class="project-img"
+                class="project-img" loading="lazy"
               />
             </div>
 
@@ -340,7 +365,7 @@
               <img
                 src="./images/Servo-Project.jpeg"
                 alt="Hybrid Dual Servo Control System"
-                class="project-img"
+                class="project-img" loading="lazy"
               />
             </div>
 
@@ -401,6 +426,7 @@
       </div>
     </section>
 
+    </main>
     <footer>
       <nav>
         <div class="nav-links-container">
